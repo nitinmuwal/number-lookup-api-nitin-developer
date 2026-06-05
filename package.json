@@ -1,0 +1,13 @@
+{
+  "name": "number-lookup-api-nitin-developer",
+  "version": "1.0.0",
+  "description": "Phone lookup API with Telegram bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@upstash/redis": "^1.31.3"
+  }
+}
